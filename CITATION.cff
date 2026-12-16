@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: >-
+  Please cite the software and specify the commit you used.
+  For the related preprint, see papers.bib.
+title: "Minimax approximation of the Lea–Coulson terminal window"
+type: software
+authors:
+  - family-names: Standrik
+    given-names: Anton
+    orcid: "https://orcid.org/0009-0004-3091-4951"
+repository-code: "https://github.com/astandrik/lea-coulson-window-lean"
+abstract: >-
+  Lean 4 proofs and exact numerical checks for the discrete minimax approximation of the Lea–Coulson terminal window.
+keywords:
+  - Lean 4
+  - minimax approximation
+  - formal verification
+references:
+  - type: unpublished
+    title: "Minimax Approximation of the Lea–Coulson Terminal Window. A Lean 4 proof for a finite Luria–Delbrück model"
+    authors:
+      - family-names: Standrik
+        given-names: Anton
+        orcid: "https://orcid.org/0009-0004-3091-4951"
+    year: 2026
+    doi: "10.83249/21fm-e586"
+    url: "https://www.alphaxiv.org/abs/2612.lea-coulson-window-lean"
