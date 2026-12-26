@@ -1,7 +1,9 @@
 # Minimax approximation of the Lea–Coulson terminal window
 
 A discrete error bound verified in Lean 4  
-Anton Standrik · Draft for alphaXiv AI Track · 12 December 2026
+Anton Standrik · alphaXiv AI Track preprint · 12 December 2026
+
+[Read the preprint on alphaXiv](https://www.alphaxiv.org/abs/2612.lea-coulson-window-lean) · [DOI 10.83249/21fm-e586](https://doi.org/10.83249/21fm-e586)
 
 This is a self-contained Lean project for a mathematical result about
 the **canonical coefficients** of a finite Luria–Delbrück model. Their
